@@ -10,7 +10,7 @@ UI/Graphics
 
 Backend logic
 * Genome core
-** Predator genome
-** Pest genome
+ * Predator genome
+ * Pest genome
 * Battle sim - traits vs. traits
 * Corporate management
